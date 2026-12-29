@@ -1,0 +1,80 @@
+/* VK-DES-LEG-02 · Páginas legales (IN-06, SDM 03.1). Solo presentación: privacy.html y terms.html. */
+@font-face { font-family: Archivo; src: url("fonts/champan-titanio/archivo.ttf"); font-weight: 100 900; }
+@font-face { font-family: "Bodoni Moda"; src: url("fonts/champan-titanio/bodoni-moda.ttf"); font-weight: 400 900; }
+
+:root {
+  color-scheme: dark;
+  /* El WebView legal no ejecuta JavaScript y no recibe la medida de la barra de estado:
+     se reserva una franja fija para que el texto no pase por debajo de ella. */
+  --legal-top: max(env(safe-area-inset-top, 0px), 52px);
+}
+body::before {
+  content: "";
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: var(--legal-top);
+  background: var(--vk-bg-base);
+}
+* { box-sizing: border-box; }
+html { background: var(--vk-bg-base); }
+body {
+  margin: 0;
+  background: var(--vk-bg-base);
+  color: var(--vk-text-primary);
+  font-family: Archivo, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+.page { max-width: calc(34em + 58px); margin: 0 auto; padding: calc(var(--legal-top) + 4px) 12px 32px; }
+.card { border: 1px solid var(--vk-line-field); border-radius: 20px; padding: 24px 18px; }
+
+.brand {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 14px;
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid rgba(216, 199, 159, .35);
+}
+.brand-mark { width: 52px; height: auto; flex: 0 0 auto; }
+.brand-name { font-size: 20px; font-weight: 700; margin: 0; }
+.brand-tag { color: var(--vk-text-secondary); font-size: 13px; }
+
+h1, h2 { font-family: "Bodoni Moda", serif; font-weight: 500; color: var(--vk-champagne-300); }
+h1 { font-size: 28px; line-height: 1.2; margin: 0 0 10px; }
+h2 {
+  font-size: 19px;
+  line-height: 1.35;
+  margin: 28px 0 12px;
+  padding-top: 20px;
+  border-top: 1px solid var(--vk-line-hairline);
+}
+.subtitle { color: var(--vk-text-secondary); font-size: 14px; margin: 0; }
+
+p, li { color: var(--vk-text-primary); }
+p { margin: 0 0 12px; }
+ul { margin: 0 0 14px; padding-left: 20px; }
+li { margin: 0 0 8px; }
+li::marker { color: var(--vk-champagne-600); }
+strong { color: var(--vk-text-primary); font-weight: 700; }
+code { font-size: .92em; color: var(--vk-text-bright); border: 1px solid var(--vk-line-field); border-radius: 6px; padding: 1px 5px; }
+
+/* El relleno vertical amplía la zona táctil del enlace sin mover el texto. */
+a { color: var(--vk-champagne-300); text-decoration: underline; text-underline-offset: 3px; padding: 14px 0; }
+a:focus-visible { outline: 2px solid var(--vk-champagne-400); outline-offset: 2px; }
+
+.footer { margin-top: 32px; padding-top: 18px; border-top: 1px solid rgba(216, 199, 159, .35); }
+.footer p { color: var(--vk-text-secondary); font-size: 13px; margin: 0; }
+
+@media (max-width: 340px) {
+  body { -webkit-hyphens: auto; hyphens: auto; }
+  h1, h2 { -webkit-hyphens: manual; hyphens: manual; }
+  .page { padding-right: 6px; padding-left: 6px; padding-bottom: 24px; }
+  .card { padding: 18px 12px; }
+  a[href^="mailto:"] { font-size: .86em; }
+}

@@ -3,27 +3,98 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Noguera Technologies — Información legal</title>
-  <meta name="description" content="Información legal pública de VaultKey, una aplicación de Noguera Technologies.">
+  <title>VaultKey — Tu vida digital. Tu bóveda.</title>
+  <meta name="description" content="VaultKey, bóveda privada de Noguera Technologies para contraseñas, notas, tarjetas, documentos, claves y códigos.">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <style>
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f7f8fa; color: #111; font-family: Inter, system-ui, sans-serif; }
-    main { width: min(560px, calc(100% - 40px)); padding: 36px; border: 1px solid #e5e7eb; border-radius: 24px; background: #fff; box-shadow: 0 12px 40px rgba(17,17,17,.06); }
-    h1 { margin: 0 0 8px; font-size: 28px; }
-    p { color: #5f6368; line-height: 1.6; }
-    nav { display: grid; gap: 12px; margin-top: 28px; }
-    a { display: block; padding: 14px 16px; border: 1px solid #d8dce2; border-radius: 12px; color: #1558d6; text-decoration: none; font-weight: 600; }
-    a:hover, a:focus { border-color: #1558d6; }
+    @font-face { font-family: Archivo; src: url("fonts/champan-titanio/archivo.ttf"); font-weight: 100 900; }
+    @font-face { font-family: "Bodoni Moda"; src: url("fonts/champan-titanio/bodoni-moda.ttf"); font-weight: 400 900; }
+    * { box-sizing: border-box; }
+    html { background: #111215; color-scheme: dark; }
+    body { margin: 0; color: #f4f0e4; font-family: Archivo, sans-serif; line-height: 1.55;
+      background: radial-gradient(ellipse 900px 700px at 50% 20%, #34353a 0%, #202125 50%, #111215 100%) no-repeat; }
+    .page { width: min(1280px, calc(100% - 48px)); margin: 0 auto; }
+    header, footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 24px; padding: 28px 0; }
+    header { border-bottom: 1px solid #3b3c40; }
+    footer { border-top: 1px solid #3b3c40; margin-top: 56px; color: #cfc9bb; }
+    .brand { display: flex; align-items: center; gap: 14px; font-size: 26px; font-weight: 700; }
+    .brand img { width: 36px; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+    a { color: #e4ded0; text-decoration: none; padding: 8px 0; }
+    a:hover, a:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
+    .hero { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 48px; padding: 48px 0; }
+    h1 { font: 400 clamp(40px, 6.4vw, 88px)/1.14 "Bodoni Moda", serif; margin: 0 0 24px; }
+    h1 span { display: block; color: #e8d5ab; }
+    .hero p { font-size: clamp(18px, 2vw, 25px); color: #d6d0c2; max-width: 22em; margin: 0 0 32px; }
+    .play { display: inline-block; padding: 16px 40px; border-radius: 12px; font-weight: 700; font-size: 20px; color: #16140f;
+      background: linear-gradient(100deg, #9c8a63, #efdcae 50%, #b29d70); }
+    ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; list-style: none; padding: 0; margin: 0; }
+    li { border: 1px solid #5b5850; border-radius: 14px; padding: 32px 12px; text-align: center; font-weight: 700; font-size: 20px; }
+    li:nth-child(-n+3) { color: #16140f; }
+    li:nth-child(1) { background: linear-gradient(100deg, #a3a6ac, #e6e8ec 50%, #a3a6ac); }
+    li:nth-child(2) { background: linear-gradient(100deg, #b9b199, #fbf5e2 50%, #cfc8b1); }
+    li:nth-child(3) { background: linear-gradient(100deg, #9c8a63, #efdcae 50%, #b29d70); }
+    li:nth-child(4) { background: linear-gradient(100deg, #373d48, #6d7482 50%, #373d48); }
+    li:nth-child(5) { background: linear-gradient(100deg, #343436, #5f5a4e 50%, #343436); }
+
+    .hero { grid-template-columns: minmax(0, 42%) minmax(0, 1fr); gap: 0; }
+    .hero h1 { font-size: min(76px, 5.6vw); white-space: nowrap; }
+    .escena { position: relative; container-type: inline-size; width: 100%; max-width: 740px; margin: 0 auto; }
+    .lienzo { position: relative; aspect-ratio: 740 / 680; perspective: 256cqw; }
+    .lienzo::before { content: ""; position: absolute; inset: -4% 0 0;
+      background: radial-gradient(ellipse 46% 44% at 50% 46%, rgba(232,213,171,.17), rgba(232,213,171,.05) 55%, transparent 75%); }
+    .tel { position: absolute; left: 50%; border-radius: 5.1cqw; padding: .95cqw;
+      background: linear-gradient(145deg, #f1e6c9, #6f6450 22%, #222327 48%, #8c7a57 78%, #d8c79f); }
+    .tel img { display: block; width: 100%; height: auto; border-radius: 4.3cqw; border: .4cqw solid #08090a; }
+    .tel::after { content: ""; position: absolute; inset: 1.35cqw; border-radius: 4cqw;
+      background: linear-gradient(118deg, rgba(255,255,255,.09), rgba(255,255,255,0) 34%); }
+    .centro { width: 37.84%; margin-left: -18.92%; top: 3.5%; z-index: 3;
+      box-shadow: 0 6cqw 9cqw rgba(0,0,0,.62), 0 1.6cqw 3cqw rgba(0,0,0,.5); }
+    .izq, .der { width: 34.6%; margin-left: -17.3%; top: 9.7%; z-index: 2; box-shadow: 0 4.6cqw 7.5cqw rgba(0,0,0,.55); }
+    .izq { transform: translateX(-97.6%) rotateY(19deg) rotateZ(-2.5deg); }
+    .der { transform: translateX(97.6%) rotateY(-19deg) rotateZ(2.5deg); }
+    .izq img, .der img { filter: brightness(.9); }
+    @media (max-width: 1100px) {
+      .hero { grid-template-columns: minmax(0, 1fr); gap: 40px; text-align: center; }
+      .hero h1 { font-size: clamp(32px, 10.5vw, 76px); }
+      .hero p { margin-inline: auto; }
+    }
+    @media (max-width: 560px) {
+      .lienzo { aspect-ratio: 740 / 660; }
+      .centro { width: 37%; margin-left: -18.5%; }
+      .izq, .der { width: 34%; margin-left: -17%; top: 11%; }
+      .izq { transform: translateX(-96%) rotateY(17deg) rotateZ(-2.5deg); }
+      .der { transform: translateX(96%) rotateY(-17deg) rotateZ(2.5deg); }
+    }
   </style>
 </head>
 <body>
-  <main>
-    <h1>Noguera Technologies</h1>
-    <p>Información legal pública de VaultKey.</p>
-    <nav aria-label="Documentos legales">
-      <a href="privacy.html">Política de Privacidad</a>
-      <a href="terms.html">Términos y Condiciones</a>
-    </nav>
-  </main>
+  <div class="page">
+    <header>
+      <div class="brand"><img src="vaultkey-escudo-completo.svg" alt="">VaultKey</div>
+      <nav aria-label="Principal"><a href="privacy.html">Privacidad</a><a href="terms.html">Condiciones de uso</a><a href="mailto:apps.nogueratech@gmail.com">Contacto</a></nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Tu vida digital.<span>Tu bóveda.</span></h1>
+          <p>Contraseñas, notas, tarjetas, documentos, claves y códigos en un solo lugar.</p>
+          <a class="play" href="https://play.google.com/store/apps/details?id=com.nogueratech.vaultkey" rel="noopener noreferrer">Google Play</a>
+        </div>
+        <div class="escena">
+          <div class="lienzo">
+            <div class="tel izq"><img src="vaultkey-contrasenas.png" width="540" height="1140" alt="Pantalla de contraseñas de VaultKey con datos ficticios"></div>
+            <div class="tel der"><img src="vaultkey-tarjetas.png" width="540" height="1140" alt="Pantalla de tarjetas de VaultKey con datos ficticios"></div>
+            <div class="tel centro"><img src="vaultkey-inicio.png" width="540" height="1140" alt="Pantalla de inicio de VaultKey con datos ficticios"></div>
+          </div>
+        </div>
+      </section>
+      <ul><li>Contraseñas</li><li>Notas</li><li>Tarjetas</li><li>Documentos</li><li>Claves y códigos</li></ul>
+    </main>
+    <footer>
+      <div><strong>VaultKey</strong> · Noguera Technologies</div>
+      <nav aria-label="Legal"><a href="privacy.html">Política de privacidad</a><a href="terms.html">Condiciones de uso</a><a href="mailto:apps.nogueratech@gmail.com">Contacto</a></nav>
+    </footer>
+  </div>
 </body>
 </html>

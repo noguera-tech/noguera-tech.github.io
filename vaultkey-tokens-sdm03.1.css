@@ -1,0 +1,212 @@
+/* SDM 03.1 · bloque :root de vaultkey-tokens.css copiado literalmente (lineas 4-214). Sin las clases de material, que podrian colisionar con las de la app. */
+:root{
+  --vk-bg-base:#070708; /* [A] Fondo de la bóveda, todas las pantallas */
+  --vk-bg-glow:#16171A; /* [A] Halo radial superior del fondo */
+  --vk-bg-glow-ceremonial:#191A1E; /* [A] Halo de bienvenida, alta y splash */
+  --vk-surface-deep:#08090A; /* [A] Ranuras hundidas: código, bandeja del kit */
+  --vk-surface-well:#0E0F11; /* [A] Campos de formulario y pozos */
+  --vk-surface-1:#121315; /* [A] Antracita inferior, paneles */
+  --vk-surface-2:#17181B; /* [A] Antracita superior, botones de icono */
+  --vk-surface-3:#1A1B1E; /* [A] Antracita de tarjetas y hojas */
+  --vk-surface-4:#1E1F23; /* [A] Avisos flotantes */
+  --vk-titanium-100:#34363B; /* [A] Luz de la placa de titanio */
+  --vk-titanium-200:#2E3034; /* [A] Placa de titanio, inicio del degradado */
+  --vk-titanium-300:#25272B; /* [A] Placa de titanio, final del degradado */
+  --vk-titanium-400:#1B1C1F; /* [A] Placa de titanio, sombra media */
+  --vk-champagne-100:#F1E6C9; /* [A] Brillo del metal, reflejos */
+  --vk-champagne-200:#EBDFC2; /* [A] Luz del metal */
+  --vk-champagne-300:#E2D4B0; /* [A] Texto de enlace y acento */
+  --vk-champagne-400:#D8C79F; /* [A] Foco, líneas activas, iconos de acción */
+  --vk-champagne-500:#CBB890; /* [A] Metal medio, marca de éxito */
+  --vk-champagne-600:#B7A378; /* [A] Metal medio oscuro */
+  --vk-champagne-700:#8C7A57; /* [A] Sombra del metal */
+  --vk-champagne-900:#5E5240; /* [A] Filo del metal sobre negro */
+  --vk-chrome-100:#F4F5F7; /* [A] Brillo del cromo */
+  --vk-chrome-200:#DADDE1; /* [A] Cromo claro */
+  --vk-chrome-300:#C9CCD1; /* [A] Iconos sobre fondo oscuro */
+  --vk-chrome-400:#B7BBC0; /* [A] Cromo medio */
+  --vk-chrome-500:#9A9EA4; /* [A] Cromo sombra media */
+  --vk-chrome-600:#6E7278; /* [A] Cromo sombra */
+  --vk-ivory-50:#F7F3EA; /* [A] Papel de documento */
+  --vk-ivory-100:#F6F1E6; /* [A] Papel del kit, luz */
+  --vk-ivory-200:#EDE5D4; /* [A] Papel del kit, medio */
+  --vk-ivory-300:#E4DAC6; /* [A] Papel del kit, sombra */
+  --vk-ivory-ink:#231E17; /* [A] Tinta sobre marfil */
+  --vk-ivory-ink-2:#5A5243; /* [A] Tinta secundaria sobre marfil */
+  --vk-ivory-ink-3:#665C4D; /* [A] Nota sobre marfil, incluidos textos de 12 px (sustituye a #7A6F5E) */
+  --vk-text-primary:#F3EFE6; /* [A] Texto principal */
+  --vk-text-bright:#E9EAEC; /* [A] Texto sobre antracita */
+  --vk-text-soft:#D2CFC8; /* [A] Texto informativo largo */
+  --vk-text-secondary:#B9BCC1; /* [A] Subtítulos y descripciones */
+  --vk-text-tertiary:#A7AAB0; /* [A] Metadatos y etiquetas */
+  --vk-text-placeholder:#8F9298; /* [A] Texto de ejemplo de los campos */
+  --vk-text-on-metal:#1C1810; /* [A] Texto sobre champán metálico */
+  --vk-status-danger:#E8B1A4; /* [A] Error de validación */
+  --vk-status-danger-strong:#E3A595; /* [A] Acción sin cifrar o arriesgada */
+  --vk-status-danger-emphasis:#F0C2B6; /* [A] Énfasis dentro de un aviso de riesgo */
+  --vk-status-success:#CBB890; /* [A] Éxito: marca champán */
+  --vk-status-attention:#D8C79F; /* [A] Advertencia: triángulo champán sobre pozo neutro */
+  --vk-status-info:#C9CCD1; /* [A] Información: icono siempre en cromo */
+  --vk-status-neutral:#7C7F85; /* [A] Sin datos */
+  --vk-status-danger-title:#F0C2B6; /* [A] Título del panel de error y texto del destructivo medio */
+  --vk-destructive-lacquer-text:#F3D2C9; /* [H] Texto sobre laca granate (gravedad grave) · alternativa histórica, sin uso nuevo (SDM03-D2) */
+  --vk-destructive-lacquer-top:#3B2622; /* [H] Laca granate, luz · alternativa histórica, sin uso nuevo (SDM03-D2) */
+  --vk-destructive-lacquer-bottom:#2A1B18; /* [H] Laca granate, sombra · alternativa histórica, sin uso nuevo (SDM03-D2) */
+  --vk-surface-disabled:#121315; /* [A] Pozo apagado del campo desactivado */
+  --vk-nav-active:#E2D4B0; /* [A] Destino activo de la barra */
+  --vk-nav-marker:#D8C79F; /* [A] Marca de 4 px del destino activo */
+  --vk-text-secondary-base:#9A9EA5; /* [A] [v03] Texto secundario habitual: subtítulos de fila, metadatos y recuentos */
+  --vk-text-secondary-high:#A7AAB0; /* [A] [v03] Texto secundario de mayor relevancia (mismo valor que `text.tertiary`, que se conserva) */
+  --vk-health-none:#8E939B; /* [A] [v03] Estado de salud de la bóveda: Sin datos */
+  --vk-health-protected:#9FD3A8; /* [A] [v03] Estado de salud de la bóveda: Protegida */
+  --vk-health-good:#8FA3B8; /* [A] [v03] Estado de salud de la bóveda: Buena */
+  --vk-health-attention:#E2B46C; /* [A] [v03] Estado de salud de la bóveda: Atención */
+  --vk-health-critical:#E8907F; /* [A] [v03] Estado de salud de la bóveda: Riesgo crítico */
+  --vk-warning-amber-icon:#E2B46C; /* [A] [v03] Icono de la advertencia ámbar (riesgos) */
+  --vk-warning-amber-text:#F1DDB8; /* [A] [v03] Texto de la advertencia ámbar */
+  --vk-destructive-coral-link:#F0C2B6; /* [A] [v03] Gravedad leve: enlace o texto destructivo */
+  --vk-destructive-coral-fill:#E8907F; /* [A] [v03] Gravedad grave: relleno del botón */
+  --vk-destructive-coral-on-fill:#1E0E0A; /* [A] [v03] Texto sobre el relleno coral */
+  --vk-line-hairline:rgba(235,238,241,.07); /* [A] Separador entre filas */
+  --vk-line-field:rgba(235,238,241,.16); /* [A] Contorno de campo en reposo */
+  --vk-line-focus:rgba(216,199,159,.75); /* [A] Contorno de campo con foco */
+  --vk-line-error:rgba(227,169,155,.7); /* [A] Contorno de campo con error */
+  --vk-scrim:rgba(4,4,5,.78); /* [A] Velo único: hojas, diálogos y recorrido (sin desenfoque) */
+  --vk-status-danger-surface:rgba(227,169,155,.08); /* [A] Velo salmón del panel de error */
+  --vk-status-danger-line:rgba(227,169,155,.35); /* [A] Contorno del panel de error */
+  --vk-line-disabled:rgba(235,238,241,.08); /* [A] Contorno del campo desactivado */
+  --vk-destructive-outline:rgba(227,169,155,.6); /* [H] Contorno del botón destructivo de gravedad media · alternativa histórica, sin uso nuevo (SDM03-D2) */
+  --vk-destructive-lacquer-edge:rgba(227,169,155,.35); /* [H] Filo de la laca granate · alternativa histórica, sin uso nuevo (SDM03-D2) */
+  --vk-warning-amber-surface:rgba(226,180,108,.08); /* [A] [v03] Fondo de la advertencia ámbar */
+  --vk-warning-amber-line:rgba(226,180,108,.35); /* [A] [v03] Contorno de la advertencia ámbar */
+  --vk-warning-amber-outline:rgba(226,180,108,.65); /* [A] [v03] Contorno del botón de acción de riesgo ámbar */
+  --vk-destructive-coral-outline:rgba(232,144,127,.6); /* [A] [v03] Gravedad media: contorno del botón */
+  --vk-destructive-coral-surface:rgba(232,144,127,.08); /* [A] [v03] Fondo de las etiquetas y grupos destructivos */
+  --vk-destructive-coral-line:rgba(232,144,127,.55); /* [A] [v03] Filo de las etiquetas y grupos destructivos */
+  --vk-grad-champagne:linear-gradient(115deg,#8C7A57 0%,#CBB890 28%,#EBDFC2 45%,#BCA87E 63%,#8E7C59 100%);
+  --vk-grad-chrome:linear-gradient(180deg,#E6E8EB 0%,#C3C7CC 48%,#D6D9DD 54%,#A3A8AE 100%);
+  --vk-grad-titanium:linear-gradient(158deg,#2E3034 0%,#1B1C1F 52%,#25272B 100%);
+  --vk-grad-titanium-edge:linear-gradient(180deg,rgba(238,240,243,.5),rgba(238,240,243,.07) 30%,rgba(0,0,0,0) 70%,rgba(238,240,243,.14));
+  --vk-grad-brush:repeating-linear-gradient(90deg,rgba(255,255,255,.022) 0 1px,transparent 1px 3px);
+  --vk-grad-anthracite:linear-gradient(180deg,#1A1B1E,#121315);
+  --vk-grad-anthracite-edge:linear-gradient(180deg,rgba(225,228,233,.26),rgba(225,228,233,.05) 45%,rgba(225,228,233,.08));
+  --vk-grad-chrome-ring:linear-gradient(140deg,#E9EBEE,#6E7278 55%,#C9CCD1);
+  --vk-grad-champagne-ring:linear-gradient(140deg,#EBDDBA,#8C7A57 55%,#D6C49B);
+  --vk-grad-ivory-paper:linear-gradient(170deg,#F6F1E6 0%,#EDE5D4 60%,#E4DAC6 100%);
+  --vk-grad-background:radial-gradient(120% 60% at 50% -10%,#16171A 0%,#070708 60%);
+  --vk-grad-background-ceremonial:radial-gradient(110% 52% at 50% 0%,#191A1E 0%,#070708 64%);
+  --vk-grad-sheen:linear-gradient(104deg,transparent 38%,rgba(255,255,255,.09) 50%,transparent 62%);
+  --vk-space-2:2px;
+  --vk-space-4:4px; /* preferente (C1) */
+  --vk-space-6:6px;
+  --vk-space-8:8px; /* preferente (C1) */
+  --vk-space-10:10px;
+  --vk-space-12:12px; /* preferente (C1) */
+  --vk-space-14:14px;
+  --vk-space-16:16px; /* preferente (C1) */
+  --vk-space-18:18px;
+  --vk-space-20:20px;
+  --vk-space-22:22px;
+  --vk-space-24:24px; /* preferente (C1) */
+  --vk-space-28:28px;
+  --vk-space-32:32px; /* preferente (C1) */
+  --vk-radius-xs:4px; /* Papel de documento, barras */
+  --vk-radius-sm:10px; /* Celdas de código, miniaturas */
+  --vk-radius-md:16px; /* Campos, pozos, avisos */
+  --vk-radius-lg:22px; /* Paneles, mosaicos */
+  --vk-radius-xl:26px; /* Tarjeta de bóveda, bandeja */
+  --vk-radius-2xl:32px; /* Hojas inferiores, barra de navegación */
+  --vk-radius-pill:999px; /* Botones, interruptores, chips */
+  --vk-shadow-inset-well:inset 0 1px 3px rgba(0,0,0,.85),0 1px 0 rgba(255,255,255,.05);
+  --vk-shadow-inset-deep:inset 0 2px 6px rgba(0,0,0,.95),inset 0 -1px 0 rgba(255,255,255,.05);
+  --vk-shadow-card:0 24px 40px -22px #000;
+  --vk-shadow-float:0 20px 34px -12px #000;
+  --vk-shadow-toast:0 16px 30px -10px #000;
+  --vk-shadow-sheet:0 -20px 50px -10px #000;
+  --vk-shadow-metal-glow:0 10px 22px -12px rgba(216,199,159,.45);
+  --vk-shadow-metal-inset:inset 0 1px 0 rgba(255,250,235,.6),inset 0 -1px 0 rgba(60,48,28,.45);
+  --vk-dur-instant:120ms;
+  --vk-dur-fast:250ms;
+  --vk-dur-base:300ms;
+  --vk-dur-moderate:450ms;
+  --vk-dur-press-in:120ms;
+  --vk-dur-press-out:180ms;
+  --vk-dur-nav-color:200ms;
+  --vk-dur-loading-ring:900ms;
+  --vk-dur-slow:500ms;
+  --vk-dur-draw:700ms;
+  --vk-dur-glow:800ms;
+  --vk-dur-verify:1100ms;
+  --vk-dur-splash:1750ms;
+  --vk-dur-toast-in:400ms; /* [v03] Entrada del aviso */
+  --vk-dur-toast-hold:2600ms; /* [v03] Permanencia mínima del aviso */
+  --vk-dur-toast-hold-long:4000ms; /* [v03] Permanencia si el texto supera `component.toast.long-text-chars` */
+  --vk-dur-toast-out:200ms; /* [v03] Salida del aviso con fundido */
+  --vk-dur-row-remove:180ms; /* [v03] Fundido y pliegue de la fila quitada */
+  --vk-dur-row-highlight:1100ms; /* [v03] Realce de la fila nueva (una sola vez) */
+  --vk-dur-fade-reduced:150ms; /* [v03] Fundido que sustituye a los desplazamientos con movimiento reducido */
+  --vk-ease-settle:cubic-bezier(.2,1,.3,1);
+  --vk-ease-enter:cubic-bezier(.2,.85,.2,1);
+  --vk-ease-spring:cubic-bezier(.3,1.3,.5,1);
+  --vk-ease-glide:cubic-bezier(.3,.9,.3,1);
+  --vk-ease-draw:cubic-bezier(.6,0,.2,1);
+  --vk-ease-handoff:cubic-bezier(.45,0,.15,1);
+  --vk-ease-linear:linear;
+  --vk-font-ui:'Archivo',system-ui,sans-serif;
+  --vk-font-display:'Bodoni Moda',Georgia,serif;
+  --vk-font-code:'JetBrains Mono',ui-monospace,monospace;
+  --vk-loading-ring-size:16px; /* [A] Diámetro del anillo de carga */
+  --vk-loading-ring-stroke:1.6px; /* [A] Trazo del anillo de carga */
+  --vk-density-compact-margin:'16px'; /* [A] Formularios y listados cuando proceda (mínimo 48 px de alto y 48 de superficie táctil) */
+  --vk-density-compact-gap:'8px'; /* [A] Formularios y listados cuando proceda (mínimo 48 px de alto y 48 de superficie táctil) */
+  --vk-density-compact-field:'52px'; /* [A] Formularios y listados cuando proceda (mínimo 48 px de alto y 48 de superficie táctil) */
+  --vk-density-compact-row:'52px'; /* [A] Formularios y listados cuando proceda (mínimo 48 px de alto y 48 de superficie táctil) */
+  --vk-density-compact-button:'48px'; /* [A] Formularios y listados cuando proceda (mínimo 48 px de alto y 48 de superficie táctil) */
+  --vk-density-balanced-margin:'24px'; /* [A] Densidad por defecto */
+  --vk-density-balanced-gap:'12px'; /* [A] Densidad por defecto */
+  --vk-density-balanced-field:'58px'; /* [A] Densidad por defecto */
+  --vk-density-balanced-row:'56px'; /* [A] Densidad por defecto */
+  --vk-density-balanced-button:'52px'; /* [A] Densidad por defecto */
+  --vk-density-spacious-margin:'24px'; /* [A] Momentos ceremoniales */
+  --vk-density-spacious-gap:'16px'; /* [A] Momentos ceremoniales */
+  --vk-density-spacious-field:'60px'; /* [A] Momentos ceremoniales */
+  --vk-density-spacious-row:'64px'; /* [A] Momentos ceremoniales */
+  --vk-density-spacious-button:'54px'; /* [A] Momentos ceremoniales */
+  --vk-nav-marker-size:4px; /* [A] Marca del destino activo */
+  --vk-shield-full-min:48px; /* [A] Escudo completo a partir de este tamaño */
+  --vk-shield-simplified-min:28px; /* [A] Escudo simplificado de 28 a 47 px; por debajo, versión de línea */
+  --vk-shield-on-ivory:#8E7C59; /* [A] Escudo sobre marfil */
+  --vk-glow-shield-verified:drop-shadow(0 0 22px rgba(216,199,159,.38)); /* [A] Halo del escudo solo al confirmar una verificación */
+  --vk-strength-segments:4; /* [A] Indicador de fuerza segmentado con etiqueta «Seguridad: …»; niveles y umbrales según la app (H2) */
+  --vk-modal-sheet-radius:32px; /* [A] Hoja inferior */
+  --vk-modal-dialog-radius:26px; /* [A] Diálogo centrado */
+  --vk-switch-surface-min:48px; /* [A] [v03] Superficie interactiva del interruptor (la baldosa o la fila completa) */
+  --vk-toast-max-visible:1; /* [A] [v03] Un único aviso visible: el nuevo sustituye al anterior y las repeticiones lo reinician */
+  --vk-toast-long-text-chars:40; /* [A] [v03] Umbral de caracteres para la permanencia larga */
+  --vk-sensitive-sheet-zones:3; /* [A] [v03] Asa, contenido desplazable y acciones fijas */
+  --vk-sensitive-sheet-dismiss-by-scrim:false; /* [A] [v03] El velo no cierra la confirmación sensible */
+  --vk-sensitive-sheet-dismiss-by-escape:false; /* [A] [v03] Escape no cierra la confirmación sensible (comportamiento real de Android pendiente, E-F10-09) */
+  --vk-row-min-height:64px; /* [A] [v03] Fila de titanio con medallón */
+  --vk-row-medallion:40px; /* [A] [v03] Medallón de icono de la fila (32 px dentro de un acordeón) */
+  --vk-progress-ring-size:44px; /* [A] [v03] Anillo indeterminado de una operación; sin porcentajes ni tiempos */
+  --vk-progress-ring-stroke:3px; /* [A] [v03] Trazo del anillo de una operación */
+  --vk-reading-line-height:1.6; /* [A] [v03] Interlineado de lectura extensa */
+  --vk-destructive-scale-light:'enlace · destructive.coral-link'; /* [A] [v03] Escala destructiva por función y gravedad (siempre con icono y texto) */
+  --vk-destructive-scale-medium:'contorno · destructive.coral-outline'; /* [A] [v03] Escala destructiva por función y gravedad (siempre con icono y texto) */
+  --vk-destructive-scale-severe:'relleno · destructive.coral-fill'; /* [A] [v03] Escala destructiva por función y gravedad (siempre con icono y texto) */
+  --vk-service-netflix:#E50914; /* [P] valor aproximado (H7) */
+  --vk-service-amazon:#FF9900; /* [P] valor aproximado (H7) */
+  --vk-service-google:#4285F4; /* [P] valor aproximado (H7) */
+  --vk-service-gmail:#D93025; /* [P] valor aproximado (H7) */
+  --vk-service-facebook:#1877F2; /* [P] valor aproximado (H7) */
+  --vk-service-instagram:#C13584; /* [P] valor aproximado (H7) */
+  --vk-touch-min:48px; /* [A] [v03] Superficie interactiva mínima de todo control propio (el tamaño visual puede ser menor) · antes 44px */
+  --vk-field:58px; /* [A] Altura del campo */
+  --vk-field-compact:52px; /* [A] Altura del campo compacto */
+  --vk-button:52px; /* [A] Altura del botón */
+  --vk-button-large:54px; /* [A] Altura del botón grande */
+  --vk-switch-track-w:44px; /* [A] [v03] Interruptor: ancho de la pista, sin estirar */
+  --vk-switch-track-h:26px; /* [A] [v03] Interruptor: alto de la pista */
+  --vk-switch-thumb:20px; /* [A] [v03] Interruptor: diámetro del pomo */
+  --vk-reading-measure:34em; /* [A] [v03] Medida máxima de una línea de lectura extensa */
+}

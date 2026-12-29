@@ -1,0 +1,3 @@
+:root { --legal-top: 12px; }
+.web-nav { display: flex; justify-content: flex-end; gap: 24px; max-width: calc(34em + 58px); margin: 0 auto; padding: 16px 12px 0; }
+.web-nav a { font-size: 15px; }
